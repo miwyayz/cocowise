@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+python-dotenv
+pydantic
+python-multipart        
+numpy                   # ai_model.py
+opencv-python-headless  # ai_model.py (cv2)
+tensorflow              
